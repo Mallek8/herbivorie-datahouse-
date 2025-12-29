@@ -1,0 +1,80 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+*.bak
+
+# CSV data files (may contain sensitive data)
+*.csv
+data/
+sample_data/*.csv
+
+# Log files
+*.log
+*.sql.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+.DS_Store
+Thumbs.db
+
+# Environment and configuration
+.env
+.env.local
+*.env
+config.local.*
+connection.properties
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# PDF reports (exclude academic documentation)
+*.pdf
+Rapport_Recapitulatif.pdf
+
+# Compiled files
+*.pyc
+__pycache__/
+*.class
+
+# Backup files
+*.bak
+*.backup
+*_backup.*
+*_old.*
+
+# Test output
+test_output/
+test_results/
+*.test.log
+
+# Documentation builds
+docs/_build/
+docs/.doctrees/
+
+# Personal notes
+NOTES.md
+TODO.md
+personal/
+
